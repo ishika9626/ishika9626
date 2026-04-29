@@ -4,8 +4,6 @@
 💡 Passionate about Machine Learning, AI & Real-world problem solving  
 
 ---
-
-## 🚀 Projects
 ## 🚀 Projects
 
 ### 🚌 AI-Based Integrated Bus Tracking System (AIBTS)
