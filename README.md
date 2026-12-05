@@ -1,51 +1,52 @@
-# Hi, I'm Ishika 👋  
+# Hi, I'm Ishika Malik 👋
 
-🎓 B.E. CSE (Data Science) Student  
-💡 Passionate about Machine Learning, AI & Real-world problem solving  
+🎓 B.Tech Computer Science and Engineering (Data Science) Student  
+🏫 Chandigarh University | Expected Graduation: 2028
 
----
-## 🚀 Projects
+I am an undergraduate student interested in applying machine learning and deep learning to real-world problems. I enjoy exploring AI-based solutions, working with Python, and building practical projects.
 
-### 🚌 AI-Based Integrated Bus Tracking System (AIBTS)
-Full Stack Web Application with multi-role access (Passenger, Driver, Admin) for real-time bus tracking, route management, and ticket booking.  
-**Tech Stack:** Next.js, React, TypeScript, MySQL  
+## 🔬 Research Interests
 
----
+- Deep Learning
+- Machine Learning
+- Computer Vision
+- Biomedical AI and ECG Signal/Image Analysis
 
-### 🧠 Vertex Presence – Smart Attendance System
-AI + RFID-based attendance system to prevent proxy attendance with real-time tracking and analytics dashboard.  
-**Tech Stack:** Python, RFID, Cloud Analytics  
+## 🛠 Technical Skills
 
----
+- **Programming:** Python, C++, SQL
+- **AI/ML:** Machine Learning fundamentals, Deep Learning fundamentals
+- **Computer Vision:** YOLOv8, OpenCV
+- **Databases:** MySQL
+- **Tools:** Git, GitHub, VS Code
 
-### 📚 Library Management System
-A system to manage book records, issue/return tracking, and user management.  
-**Tech Stack:** SQL, Backend Development  
----
+## 🚀 Selected Projects
 
-## 🛠 Skills
+### 1. Human Headcount Detection
+A computer-vision project using YOLOv8 and Python to detect and count people in visual input.
 
-### 💻 Programming Languages
-- C++, Python, SQL, TypeScript
+**Technologies:** Python, YOLOv8, OpenCV
 
-### 🌐 Web Development
-- Next.js, React.js, HTML, CSS
+### 2. Vertex Presence – Smart Attendance System
+An AI and RFID-based attendance-system concept designed to support attendance tracking and analytics.
 
-### 🧠 AI & Data Science
-- Machine Learning, Data Analysis, Anomaly Detection
+**Technologies:** Python, RFID, Data Analytics
 
-### 🗄 Database
-- MySQL
+### 3. AI-Based Integrated Bus Tracking System
+A full-stack project concept for passenger, driver and administrator workflows, including bus tracking and route management.
 
-### ⚙️ Tools & Technologies
-- Git, GitHub, VS Code
+**Technologies:** React, Next.js, TypeScript, MySQL
 
----
+## 🎯 Current Learning Goals
 
-## 📊 GitHub Stats
-![Stats](https://github-readme-stats.vercel.app/api?username=piyushmishra19)
+- Strengthening Python and machine-learning fundamentals
+- Exploring deep learning for biomedical applications
+- Learning how to read and reproduce research papers
+- Developing well-documented, reproducible projects
 
----
+## 🤝 Connect
 
-## 📫 Connect with me
-- LinkedIn: https://linkedin.com/in/YOUR-LINK
+- LinkedIn: [www.linkedin.com/in/ishika-malik-b03993347]
+- GitHub: https://github.com/ishika9626
+
+I am interested in learning, collaborating and contributing to research-oriented AI and machine-learning projects.
