@@ -22,10 +22,10 @@ I am an undergraduate student interested in applying machine learning and deep l
 
 ## 🚀 Selected Projects
 
-### 1. Human Headcount Detection
-A computer-vision project using YOLOv8 and Python to detect and count people in visual input.
+### 1. CARE GATE - Smart Healthcare Management System
+CareGate is a full-stack healthcare management platform designed to simplify patient management and streamline healthcare services. It provides secure authentication, efficient data management, and a user-friendly interface to improve healthcare accessibility.
 
-**Technologies:** Python, YOLOv8, OpenCV
+**Tech Stack:** React.js, TypeScript, FastAPI, Python, PostgreSQL, SQLAlchemy, JWT Authentication.
 
 ### 2. Vertex Presence – Smart Attendance System
 An AI and RFID-based attendance-system concept designed to support attendance tracking and analytics.
@@ -35,7 +35,11 @@ An AI and RFID-based attendance-system concept designed to support attendance tr
 ### 3. AI-Based Integrated Bus Tracking System
 A full-stack project concept for passenger, driver and administrator workflows, including bus tracking and route management.
 
+### 4. Human Headcount Detection
+A computer-vision project using YOLOv8 and Python to detect and count people in visual input.
 **Technologies:** React, Next.js, TypeScript, MySQL
+
+**Technologies:** Python, YOLOv8, OpenCV
 
 ## 🎯 Current Learning Goals
 
