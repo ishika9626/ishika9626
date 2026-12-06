@@ -50,7 +50,7 @@ A computer-vision project using YOLOv8 and Python to detect and count people in 
 
 ## 🤝 Connect
 
-- LinkedIn: [www.linkedin.com/in/ishika-malik-b03993347]
+- LinkedIn: [https://www.linkedin.com/in/ishikamalik12/]
 - GitHub: https://github.com/ishika9626
 
 I am interested in learning, collaborating and contributing to research-oriented AI and machine-learning projects.
